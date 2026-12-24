@@ -1,36 +1,27 @@
-# 🧮 Datatypes-Complex Number Creation in Python
+# Datatypes-Read and Print a String in Python
 
 ## 🎯 Aim
-To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
+To write a Python program to read a string from the user and then print it.
 
 ## 🧠 Algorithm
-1. Read an integer input from the user and assign it to the variable `a` (real part).
-2. Read another integer input from the user and assign it to the variable `b` (imaginary part).
-3. Create a complex number `x` using the `complex(a, b)` function.
-4. Print the complex number `x`.
-5. Print the real part of `x` using `x.real`.
-6. Print the imaginary part of `x` using `x.imag`.
+1. Assign a variable named `men_stepped_on_the_moon`.
+2. Use `input()` to read a string from the user and store it in the variable.
+3. Print the value stored in the variable.
 
-## 💻 Program
-~~~
-a=int(input()) 
+## 🧾 Program
 
-b=int(input()) 
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+```
 
-x=complex(a,b) 
-
-print(x) 
-
-print(x.real) 
-
-print(x.imag)
-~~~
 ## Output
 
-<img width="452" height="272" alt="image" src="https://github.com/user-attachments/assets/1966bb8c-084d-4eb7-9151-0ed2d13764be" />
-
+```text
+Enter a string: Neil Armstrong
+Neil Armstrong
+```
 
 ## Result
 
-Thus the prgram has been successfully executed.
-
+Thus, the Python program to read a string from the user and print it was executed successfully and the output was verified.
